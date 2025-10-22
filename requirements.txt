@@ -1,0 +1,17 @@
+# Core
+torch==2.2.0
+torchvision==0.18.1
+torchaudio==2.2.0
+
+# For image handling
+Pillow==10.1.0
+numpy==1.27.5
+
+# Streamlit for GUI
+streamlit==1.25.0
+
+# Optional (for progress bars and utilities)
+tqdm==4.66.1
+
+# For system paths and JSON
+pyyaml==6.0
